@@ -1,0 +1,27 @@
+.card{
+    width:400px ;
+    padding: 45px;
+    border-radius:20px ;
+    text-align: center;
+    background: rgb(1, 255, 187);
+}
+
+.card2{
+    width: 700px;
+    padding: 30px;
+    border-radius: 20;
+    text-align: center;
+    background: greenyellow;
+}
+
+.top_bar{
+    width: 100%;
+    padding: 25;
+    border-radius:0;
+    text-align: left;
+    background: gray;
+    color: azure;
+    word-spacing: 20px;
+    
+
+}
